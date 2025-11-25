@@ -1,0 +1,10 @@
+{
+  "name": "personal-stylist-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "powershell -Command \"cd server; npm install; cd ../client; npm install\"",
+    "build-and-start": "powershell -Command \"cd client; npm run build; cd ../server; npm start\"",
+    "dev-both": "powershell -Command \"Start-Process -NoNewWindow -FilePath npm -ArgumentList 'run','dev' -WorkingDirectory server; Start-Process -NoNewWindow -FilePath npm -ArgumentList 'run','dev' -WorkingDirectory client\""
+  }
+}
